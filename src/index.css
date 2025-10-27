@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* FlashLearn Design System - Kolchi hna HSL colors */
+    --background: 0 0% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Primary - Blue dyal FlashLearn */
+    --primary: 217 91% 53%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 45%;
+
+    /* Secondary - Lwena fati7 */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    /* Muted - L colors khfaf */
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Accent - FlashLearn accent */
+    --accent: 217 91% 95%;
+    --accent-foreground: 217 91% 53%;
+
+    /* Destructive - 7mar l erreurs */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success - Kh9ar l success */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Border w Input */
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 53%;
+
+    --radius: 0.5rem;
+
+    /* Shadows - Dla3 zwina */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+
+    /* Sidebar colors */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 217 91% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 91% 95%;
+    --sidebar-accent-foreground: 217 91% 53%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 217 91% 53%;
+  }
+
+  /* Dark mode - Colors dyal night mode */
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 0 0% 98%;
+
+    --card: 222 47% 15%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 222 47% 15%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary - Blue dyal FlashLearn f dark */
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 70%;
+
+    /* Secondary - Lwena fl dark */
+    --secondary: 217 32% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted - L colors khfaf fl dark */
+    --muted: 217 32% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    /* Accent - FlashLearn accent fl dark */
+    --accent: 217 32% 18%;
+    --accent-foreground: 217 91% 60%;
+
+    /* Destructive - 7mar l erreurs fl dark */
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Success - Kh9ar l success fl dark */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Border w Input fl dark */
+    --border: 217 32% 25%;
+    --input: 217 32% 25%;
+    --ring: 217 91% 60%;
+
+    /* Sidebar colors fl dark */
+    --sidebar-background: 222 47% 13%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 32% 18%;
+    --sidebar-accent-foreground: 217 91% 60%;
+    --sidebar-border: 217 32% 25%;
+    --sidebar-ring: 217 91% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
